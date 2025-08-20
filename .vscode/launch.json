@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "BinarySearch",
+      "request": "launch",
+      "mainClass": "BinarySearch",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "daaproject1",
+      "request": "launch",
+      "mainClass": "daaproject1",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearchWithMidHeader",
+      "request": "launch",
+      "mainClass": "BinarySearchWithMidHeader",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearchDarkTheme",
+      "request": "launch",
+      "mainClass": "BinarySearchDarkTheme",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearchHeaderOnly",
+      "request": "launch",
+      "mainClass": "BinarySearchHeaderOnly",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearchGUI",
+      "request": "launch",
+      "mainClass": "BinarySearchGUI",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "LinearSearchVisualizer",
+      "request": "launch",
+      "mainClass": "LinearSearchVisualizer",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearchAnimation",
+      "request": "launch",
+      "mainClass": "BinarySearchAnimation",
+      "projectName": "project_7c8b26c8"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "d:/sem-4/DAA/project",
+      "program": "d:/sem-4/DAA/project/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
